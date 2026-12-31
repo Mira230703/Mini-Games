@@ -1,0 +1,44 @@
+C:\Users\yongyi\Desktop\frog\frog\bin\Debug\frog.exe.config
+C:\Users\yongyi\Desktop\frog\frog\bin\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog\frog\bin\Debug\frog.pdb
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.csproj.AssemblyReference.cache
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.csproj.SuggestedBindingRedirects.cache
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.Form1.resources
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.Properties.Resources.resources
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.csproj.GenerateResource.cache
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.csproj.CoreCompileInputs.cache
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog\frog\obj\Debug\frog.pdb
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\bin\Debug\frog.exe.config
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\bin\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\bin\Debug\frog.pdb
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.csproj.AssemblyReference.cache
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.csproj.SuggestedBindingRedirects.cache
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.Form1.resources
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.Properties.Resources.resources
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.csproj.GenerateResource.cache
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.csproj.CoreCompileInputs.cache
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog_backup\frog\frog\obj\Debug\frog.pdb
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\bin\Debug\frog.exe.config
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\bin\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\bin\Debug\frog.pdb
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.csproj.AssemblyReference.cache
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.csproj.SuggestedBindingRedirects.cache
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.Form1.resources
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.Properties.Resources.resources
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.csproj.GenerateResource.cache
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.csproj.CoreCompileInputs.cache
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.exe
+C:\Users\yongyi\Desktop\frog_backup\frog(剩掉入河裡判斷)\frog\obj\Debug\frog.pdb
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\bin\Debug\frog.exe.config
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\bin\Debug\frog.exe
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\bin\Debug\frog.pdb
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.csproj.AssemblyReference.cache
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.csproj.SuggestedBindingRedirects.cache
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.Form1.resources
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.Properties.Resources.resources
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.csproj.GenerateResource.cache
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.csproj.CoreCompileInputs.cache
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.exe
+C:\Users\yongyi\Desktop\about team\frog 已正常\frog\obj\Debug\frog.pdb
