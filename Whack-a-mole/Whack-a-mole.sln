@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Whack-a-mole", "Whack-a-mole\Whack-a-mole.csproj", "{7CE74E6A-89FC-4EDE-ABD2-B91D150B1063}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CE74E6A-89FC-4EDE-ABD2-B91D150B1063}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CE74E6A-89FC-4EDE-ABD2-B91D150B1063}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CE74E6A-89FC-4EDE-ABD2-B91D150B1063}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CE74E6A-89FC-4EDE-ABD2-B91D150B1063}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3E617959-1B3B-4DDF-83AA-8A96C8CBBE5D}
+	EndGlobalSection
+EndGlobal
